@@ -1,1 +1,1 @@
-Ryan's method of illumina to lgen, lgen to ped and map, ped and map to bed/bim/fam doesn't work for me. Plink needs a fam file to convert lgen to ped, so I made one in R with Rscript make_fam.R
+First step is converting data to plink format, in this case converting illumina date to bed/bim/fam. Ryan's method of illumina to lgen, lgen to ped and map, ped and map to bed/bim/fam is mostly fine, but it needs a fam to create ped/map. I made one in R with Rscript make_fam.R
