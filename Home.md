@@ -1,1 +1,1 @@
-Welcome to the gwasqc_pipeline wiki!
+This repo was forked from Ryan, refer to his wiki [here](https://github.com/RyanSchu/gwasqc_pipeline/wiki) for main instructions. I'm adding my updates/notes here.
