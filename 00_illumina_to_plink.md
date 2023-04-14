@@ -1,0 +1,1 @@
+Ryan's method of illumina to lgen, lgen to ped and map, ped and map to bed/bim/fam doesn't work for me. Plink needs a fam file to convert lgen to ped, so I made one in R with Rscript make_fam.R
