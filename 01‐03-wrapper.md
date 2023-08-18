@@ -2,7 +2,7 @@ Steps 01-03 can use a wrapper script, rather than running each step individually
 
 --output flag: directory where you'd like to send all your QC folders - will be folder hierarchy
 
-'''
+'''{r}
 /home/isabelle/gwasqc_pipeline/shellscripts/01MissingnessFiltering \
         --bfile /home/isabelle/METS/bedfiles/2023-07-26_platesA1A2B1B2 \
         --out /home/isabelle/METS/qc_steps/
