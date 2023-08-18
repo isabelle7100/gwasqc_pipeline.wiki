@@ -1,3 +1,3 @@
-First step is converting data to plink format, in this case converting illumina date to bed/bim/fam. Ryan's method of illumina to lgen, lgen to ped and map, ped and map to bed/bim/fam is mostly fine, but it needs a fam to create ped/map. I made one in R with Rscript make_fam.R
+First step is converting data to plink format, in this case converting illumina date to bed/bim/fam. Ryan's method of illumina to lgen, lgen to ped and map, ped and map to bed/bim/fam is mostly fine, but it needs a fam to create ped/map. I made one in R with Rscript make_fam.R. Ryan used argparser in steps 01-03 and I did not to put this shell script together, but I might come back and do it later?
 
 New order of steps (in shell script 00) is illumina to lgen, make fam file, lgen/map/fam to ped, and finally ped/map to bed/bim/fam.
