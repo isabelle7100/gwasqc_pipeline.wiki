@@ -1,1 +1,16 @@
-Steps 01-03 have a wrapper script, rather than running each step individually like 00.
+Steps 01-03 can use a wrapper script, rather than running each step individually like 00 (which itself is kind of a wrapper). In this example, step 03 is ryan's original code from the last time he ran this script, so far i'm not doing that step yet until i see how output from 01 and 02 go
+
+--output flag: directory where you'd like to send all your QC folders - will be folder hierarchy
+
+`/home/isabelle/gwasqc_pipeline/shellscripts/01MissingnessFiltering \
+        --bfile /home/isabelle/METS/bedfiles/2023-07-26_platesA1A2B1B2 \
+        --out /home/isabelle/METS/qc_steps/
+/home/isabelle/gwasqc_pipeline/shellscripts/02RelatednessFiltering \
+        -b /home/isabelle/METS/qc_steps/missingness_hwe_steps/05filtered_HWE \
+        -o /home/isabelle/METS/qc_steps/ \
+        --rel 0.1
+/home/ryan/gwasqc_pipeline/shellscripts/03MergeHapMap \
+        -b /home/ryan/topmed/gwas_qc/${pop}/WG/relatedness_steps/04LD_pruned \
+        -h /home/ryan/HAPMAP3_hg19/hg38/topmedid_format \
+        -o /home/ryan/topmed/gwas_qc/${pop}/WG/hg18`
+
